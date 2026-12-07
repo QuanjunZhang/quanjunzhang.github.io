@@ -11,3 +11,6 @@ main:
 
   - title: "Services"
     url: "/Services/"
+
+  - title: "Group"
+    url: "/group/"
